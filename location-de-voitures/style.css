@@ -4,10 +4,12 @@
 }
 body{
   background: url(img/bg-principlae.jpg);
+
 }
+
 .navbar {
     display: flex;
-    background-color: white;
+    background-color: #cfb174;
 }
 .section {
     display: flex;
@@ -20,7 +22,7 @@ body{
    margin-top:20px;
 }
 
-.section a {
+.section a, td a {
     text-decoration: none;
     color: black;
 }
@@ -30,10 +32,51 @@ body{
 }
 
 .logo img {
-    height: 80px;
-    width: 80px;
+    height: 60px;
+    width: 60px;
     border-radius: 50%;
 }
+.container{
+    width: 100%;
+
+}
 table{
-    border :2px black ;
+    width: 80%;
+    border :2px solid  black ;
+    border-collapse: collapse;
+    margin-left: 9rem;
+    background-color: aliceblue;
+    
+    
+    
+}
+.entete{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+th{
+    background-color: #4CAF50; 
+    color: white;              
+    padding: 10px;             
+    text-align: center;          
+    border: 1px solid #ddd; 
+}
+td{
+    text-align: center;
+    border: 2px solid black;
+    height: 30px;
+}
+.container-creat{
+    display: flex;
+    flex-direction: column;
+    justify-content:space-around;
+    align-items: center;
+    width: 30rem;
+    height: 30rem;
+    background-color: white;
+    position: absolute;
+    left: 30rem;
+    top: 10rem;
+   
 }
